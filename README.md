@@ -45,6 +45,11 @@ When RAM is short but the pool has room, it lists the big RAM arrays you could m
 `__attribute__((section(".pool")))`. That one is your call (only for arrays your code fills itself), so it's
 advice, not an edit.
 
+## No toolchain? We run it for you
+
+Send your firmware's repository on [aikellogg.com/#/shrink](https://aikellogg.com/#/shrink) ("Shrink my firmware"): we
+run FM-1 Shrink on it and email you the report, the patch and a test build to try. Free.
+
 ## Use
 
 Run it where your firmware builds (it uses your toolchain, nothing else to install: Python 3 standard library).
