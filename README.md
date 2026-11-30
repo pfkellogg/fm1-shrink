@@ -3,6 +3,7 @@
 **Make your M-VAVE FM-1 firmware fit its memory.**
 
 ▶ The video (2:55): https://youtu.be/WIYJnvlhR9w
+▶ How-to, two ways (we run it for you at aikellogg.com/#/shrink, or you run it): https://youtu.be/FVoRWq0BM4E
 
 The FM-1 is a small suitcase. A Felucca-style firmware gets about **560 KB for code**, **96 KB of RAM** and a
 **336 KB pool** for big buffers. Add a sound, a feature or a Big Screen, and the build stops with
